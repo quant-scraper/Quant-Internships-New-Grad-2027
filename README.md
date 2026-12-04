@@ -4,7 +4,7 @@ Every open internship and graduate role at 54 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**388** internships · **218** graduate roles · **47** programmes & insight weeks · updated 2026-12-04 09:10 UTC
+**387** internships · **218** graduate roles · **47** programmes & insight weeks · updated 2026-12-04 19:44 UTC
 
 ## Where the roles are
 
@@ -12,17 +12,17 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 |---|---:|---:|---:|---:|
 | Trading | [46](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [44](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [30](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [112](https://quant-scraper.com/quant?for=students&discipline=trading) |
 | Quantitative research | [101](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [69](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [61](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [200](https://quant-scraper.com/quant?for=students&discipline=research) |
-| Software & technology | [105](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [58](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [221](https://quant-scraper.com/quant?for=students&discipline=technology) |
+| Software & technology | [104](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [58](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [220](https://quant-scraper.com/quant?for=students&discipline=technology) |
 | Operations, risk & other | [67](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [34](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [31](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [120](https://quant-scraper.com/quant?for=students&discipline=other) |
 
 <sub>A role open in several regions counts once in each.</sub>
 
 ## Contents
 
-- [Internships](#internships) (388)
+- [Internships](#internships) (387)
   - [Trading](#trading--internships) (67)
   - [Quantitative research](#quantitative-research--internships) (126)
-  - [Software & technology](#software--technology--internships) (128)
+  - [Software & technology](#software--technology--internships) (127)
   - [Operations, risk & other](#operations-risk--other--internships) (67)
 - [Graduate roles](#graduate-roles) (218)
   - [Trading](#trading--graduate-roles) (43)
@@ -41,8 +41,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
-| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Amsterdam Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048591) | Amsterdam | General | — | Nov 23 |
-| ↳ | [London Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970) | London | General | — | Nov 23 |
 | **[Optiver](https://quant-scraper.com/companies/optiver)** | [FutureFocus: Quants 2027](https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/) | Chicago | Quant | USD 88k | Nov 20 |
 | **[Akuna Capital](https://quant-scraper.com/companies/akuna)** | [Trading Sneak Peek Program: August 2027](https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610) | Chicago | General | — | Nov 19 |
 | ↳ | [Trading Sneak Peek Program: January 2027](https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500) | Chicago | General | — | Nov 19 |
@@ -104,6 +102,8 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Quantitative Trader](https://www.janestreet.com/join-jane-street/position/8474407002/) | London | Quant | — | — |
 | ↳ | [Sales and Trading](https://www.janestreet.com/join-jane-street/position/8537797002/) | London | General | — | — |
 | ↳ | [Sales and Trading](https://www.janestreet.com/join-jane-street/position/8630687002/) | Hong Kong | General | — | — |
+| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Amsterdam Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048591) | Amsterdam | General | — | — |
+| ↳ | [London Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970) | London | General | — | — |
 | **Optiver** | [Quantitative Trading Internship (Singapore) - 2027](https://www.optiver.com/join-us/jobs/trading/singapore/quantitative-trading-internship-singapore-2027/) | Singapore | Quant | — | — |
 | ↳ | [Quantitative Trading Internship (Summer 2027 - Shanghai)](https://www.optiver.com/join-us/jobs/trading/shanghai/quantitative-trading-internship-summer-2027-shanghai/) | Shanghai | Quant | — | — |
 | ↳ | [Quantitative Trading Internship (Taiwan) - 2027](https://www.optiver.com/join-us/jobs/trading/taipei/quantitative-trading-internship-taiwan-2027/) | Taipei | Quant | — | — |
@@ -280,7 +280,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 ### Software & technology — internships
 
 <details open>
-<summary><b>Software</b> (46)</summary>
+<summary><b>Software</b> (45)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -289,7 +289,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Intern Software Developer - Montreal - 2027](https://www.squarepoint-capital.com/opportunity-details?id=7905463&gh_jid=7905463) | Montreal | — | Nov 30 |
 | ↳ | [Intern Software Developer - London - 2027](https://www.squarepoint-capital.com/opportunity-details?id=7231006&gh_jid=7231006) | London | — | Nov 30 |
 | **[Tower Research Capital](https://quant-scraper.com/companies/tower)** | [Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027)](https://www.tower-research.com/open-positions/?gh_jid=8212179) | Montreal | — | Nov 30 |
-| **[Aquatic Capital Management](https://quant-scraper.com/companies/aquatic)** | [Software Engineer, Intern (Summer 2027)](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002) | Chicago | — | Nov 23 |
 | **[Hudson River Trading](https://quant-scraper.com/companies/hrt)** | [Software Engineering Internship (C++ or Python) - Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | Austin, Chicago +3 | USD 302k | Nov 19 |
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Discovery Programme : Macro Analyst (On-Site Dublin or London)](https://careers.sig.com/jobs/13862) | London | — | Nov 19 |
 | **[Schonfeld](https://quant-scraper.com/companies/schonfeld)** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) | Singapore | — | Nov 11 |
