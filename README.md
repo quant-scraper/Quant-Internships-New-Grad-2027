@@ -4,7 +4,7 @@ Every open internship and graduate role at 54 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**387** internships · **219** graduate roles · **47** programmes & insight weeks · updated 2026-12-05 04:24 UTC
+**387** internships · **219** graduate roles · **47** programmes & insight weeks · updated 2026-12-05 14:24 UTC
 
 ## Where the roles are
 
