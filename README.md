@@ -4,30 +4,30 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**323** internships · **203** graduate roles · **79** programmes & insight weeks · updated 2026-12-18 09:00 UTC
+**322** internships · **205** graduate roles · **79** programmes & insight weeks · updated 2026-12-18 11:22 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
 | Trading | [45](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [40](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [29](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [106](https://quant-scraper.com/quant?for=students&discipline=trading) |
-| Quantitative research | [97](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [62](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [61](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [190](https://quant-scraper.com/quant?for=students&discipline=research) |
-| Software & technology | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [82](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [57](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [196](https://quant-scraper.com/quant?for=students&discipline=technology) |
+| Quantitative research | [96](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [61](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [60](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [189](https://quant-scraper.com/quant?for=students&discipline=research) |
+| Software & technology | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [84](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [57](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [198](https://quant-scraper.com/quant?for=students&discipline=technology) |
 | Operations, risk & other | [66](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [33](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [27](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [113](https://quant-scraper.com/quant?for=students&discipline=other) |
 
 <sub>A role open in several regions counts once in each.</sub>
 
 ## Contents
 
-- [Internships](#internships) (323)
+- [Internships](#internships) (322)
   - [Trading](#trading--internships) (49)
-  - [Quantitative research](#quantitative-research--internships) (117)
+  - [Quantitative research](#quantitative-research--internships) (116)
   - [Software & technology](#software--technology--internships) (101)
   - [Operations, risk & other](#operations-risk--other--internships) (56)
-- [Graduate roles](#graduate-roles) (203)
+- [Graduate roles](#graduate-roles) (205)
   - [Trading](#trading--graduate-roles) (42)
   - [Quantitative research](#quantitative-research--graduate-roles) (68)
-  - [Software & technology](#software--technology--graduate-roles) (79)
+  - [Software & technology](#software--technology--graduate-roles) (81)
   - [Operations, risk & other](#operations-risk--other--graduate-roles) (14)
 - [Programmes & insight weeks](#programmes--insight-weeks) (79)
   - [Trading](#trading--programmes--insight-weeks) (15)
@@ -94,7 +94,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 ### Quantitative research — internships
 
 <details open>
-<summary><b>Quant</b> (80)</summary>
+<summary><b>Quant</b> (79)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -174,7 +174,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) | London, Paris +2 | USD 120k–180k | — |
 | ↳ | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002) | New York | USD 120k–180k | — |
 | ↳ | [Summer 2027 Quantitative Research Internship](https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002) | New York | USD 240k–300k | — |
-| **[Squarepoint Capital](https://quant-scraper.com/companies/squarepoint)** | [Intern Quant Researcher](https://www.squarepoint-capital.com/opportunity-details?id=243853&gh_jid=243853) | London, Paris +3 | USD 150k+ | — |
 | **[Two Sigma](https://quant-scraper.com/companies/twosigma)** | [Quantitative Researcher - Intern (2027 Summer)](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Intern-2027-Summer/13945) | New York | USD 302k | — |
 | **[Virtu Financial](https://quant-scraper.com/companies/virtu)** | [2027 Internship - Quantitative Researcher (PhD)](https://job-boards.greenhouse.io/virtu/jobs/8624424002) | New York | USD 260k–302k | — |
 | ↳ | [2027 Internship - Quantitative Researcher (PhD)](https://job-boards.greenhouse.io/virtu/jobs/7617953002) | Singapore | — | — |
@@ -695,15 +694,17 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 </details>
 
 <details>
-<summary><b>Hardware</b> (6)</summary>
+<summary><b>Hardware</b> (8)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
+| **[Optiver](https://quant-scraper.com/companies/optiver)** | [Graduate ASIC Front-End Design Engineer](https://www.optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/) | Amsterdam | — | Dec 18 |
+| ↳ | [Graduate ASIC Physical Design Engineer](https://www.optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-physical-design-engineer/) | Amsterdam | — | Dec 18 |
 | **[Hudson River Trading](https://quant-scraper.com/companies/hrt)** | [Design Verification (DV) Engineer - 2027 Grads](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167806) | New York | USD 300k | — |
 | ↳ | [Hardware Design Engineer - 2027 Grads](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167807) | New York | USD 300k | — |
 | **[Jane Street](https://quant-scraper.com/companies/janestreet)** | [Hardware Engineer (FPGA/ASIC)](https://www.janestreet.com/join-jane-street/position/8646893002/) | New York | USD 300k | — |
 | ↳ | [Hardware Engineer (FPGA/ASIC)](https://www.janestreet.com/join-jane-street/position/8651405002/) | London | — | — |
-| **[Optiver](https://quant-scraper.com/companies/optiver)** | [Graduate FPGA Engineer (2027 Start - Chicago)](https://www.optiver.com/join-us/jobs/technology/chicago/graduate-fpga-engineer-2027-start-chicago/) | Chicago | USD 200k | — |
+| **Optiver** | [Graduate FPGA Engineer (2027 Start - Chicago)](https://www.optiver.com/join-us/jobs/technology/chicago/graduate-fpga-engineer-2027-start-chicago/) | Chicago | USD 200k | — |
 | ↳ | [Graduate FPGA Engineer (2027 Start)](https://www.optiver.com/join-us/jobs/technology/amsterdam/graduate-fpga-engineer-2027-start/) | Amsterdam | — | — |
 
 </details>
