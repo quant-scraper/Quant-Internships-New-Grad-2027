@@ -4,7 +4,7 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**322** internships · **205** graduate roles · **79** programmes & insight weeks · updated 2026-12-18 11:22 UTC
+**322** internships · **205** graduate roles · **79** programmes & insight weeks · updated 2026-12-18 13:34 UTC
 
 ## Where the roles are
 
@@ -41,6 +41,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
+| **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Quant Trading Intern](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101) | Amsterdam | Quant | — | Dec 9 |
 | **[Maven Securities](https://quant-scraper.com/companies/maven)** | [London Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970) | London | General | — | Dec 8 |
 | ↳ | [Amsterdam Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048591) | Amsterdam | General | — | Dec 8 |
 | **[Virtu Financial](https://quant-scraper.com/companies/virtu)** | [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) | New York | General | USD 120k–156k | Dec 4 |
@@ -77,7 +78,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Quantitative Systematic Trading Internship - Master's: Summer 2027](https://careers.sig.com/jobs/10823) | Bala Cynwyd | Quant | — | Apr 21 |
 | ↳ | [Quantitative Systematic Trading Internship - PhD: Summer 2027](https://careers.sig.com/jobs/10821) | Bala Cynwyd | Quant | — | Apr 21 |
 | ↳ | [Quantitative Systematic Trading Internship - PhD](https://careers.sig.com/jobs/10435) | Sydney | Quant | — | Jan 5 |
-| **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Quant Trading Intern](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101) | Amsterdam | Quant | — | — |
 | **[DRW](https://quant-scraper.com/companies/drw)** | [Quantitative Trading Analyst Intern](https://www.drw.com/work-at-drw/listings/quantitative-trading-analyst-intern-3454789) | London | Quant | — | — |
 | ↳ | [Quantitative Trading Analyst Intern](https://www.drw.com/work-at-drw/listings/quantitative-trading-analyst-intern-3375090) | Chicago | Quant | USD 250k | — |
 | **[IMC](https://quant-scraper.com/companies/imc)** | [Trader Assistant (Working Student)](https://job-boards.eu.greenhouse.io/imc/jobs/4753890101) | Amsterdam | General | — | — |
@@ -487,6 +487,8 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **[Wolverine Trading](https://quant-scraper.com/companies/wolverine)** | [Entry-Level Floor Trader](https://careers.wolve.com/en/postings/31a7d5ae-564a-47de-98ee-11858b627e4d) | Chicago | General | USD 50k–100k | Dec 16 |
 | **[Akuna Capital](https://quant-scraper.com/companies/akuna)** | [Junior Trader](https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141) | Chicago | General | USD 150k+ | Dec 15 |
 | **[Bridgewater Associates](https://quant-scraper.com/companies/bridgewater)** | [Trading Associate](https://job-boards.greenhouse.io/bridgewater89/jobs/8750718002) | Westport | General | USD 165k–190k | Dec 14 |
+| **Da Vinci** | [Graduate Trading Risk Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4719855101) | Amsterdam | General | — | Dec 9 |
+| ↳ | [Graduate Trader](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4043984101) | Amsterdam | General | — | Dec 9 |
 | **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Graduate Floor Trader 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763) | Chicago | General | — | Dec 8 |
 | **[Old Mission Capital](https://quant-scraper.com/companies/oldmission)** | [ETF Sales Trader - 2027 Graduate Program (August Start)](https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d) | New York | General | USD 100k | Dec 7 |
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Graduate Trading Operations Analyst: 2028](https://careers.sig.com/jobs/15413) | Sydney | General | — | Dec 6 |
@@ -513,8 +515,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **Susquehanna International Group** | [Quantitative Systematic Trader - Master's: 2027](https://careers.sig.com/jobs/11022) | New York | Quant | USD 300k | Jun 29 |
 | ↳ | [Quantitative Systematic Trader - Master's: 2027](https://careers.sig.com/jobs/11020) | Bala Cynwyd | Quant | — | Jun 29 |
 | ↳ | [Quantitative Systematic Trader - Honours and Master’s: 2026](https://careers.sig.com/jobs/10432) | Sydney | Quant | — | Jan 5 |
-| **Da Vinci** | [Graduate Trader](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4043984101) | Amsterdam | General | — | — |
-| ↳ | [Graduate Trading Risk Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4719855101) | Amsterdam | General | — | — |
 | **[Geneva Trading](https://quant-scraper.com/companies/geneva)** | [Graduate Junior Discretionary Trader - Dublin](https://job-boards.greenhouse.io/genevatrading/jobs/5235738007) | Dublin | General | — | — |
 | **[Graviton Research Capital](https://quant-scraper.com/companies/graviton)** | [Graduate Central Execution Trader](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8862376002) | Singapore | Quant | — | — |
 | **[Jane Street](https://quant-scraper.com/companies/janestreet)** | [Quantitative Trader](https://www.janestreet.com/join-jane-street/position/8573523002/) | New York | Quant | USD 300k | — |
@@ -537,6 +537,8 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **[Chicago Trading Company](https://quant-scraper.com/companies/ctc)** | [Systematic Quantitative Researcher - PhD](https://www.chicagotrading.com/early-career-job/?gh_jid=4645631005) | Chicago, New York | USD 175k–200k | Dec 14 |
 | **[Akuna Capital](https://quant-scraper.com/companies/akuna)** | [Junior Quantitative Developer & Strategist](https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687) | Chicago | USD 150k+ | Dec 11 |
 | ↳ | [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) | Chicago | USD 150k+ | Dec 11 |
+| **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Graduate Quant](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4241558101) | Miami | — | Dec 9 |
+| ↳ | [Graduate Quant](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4046970101) | Amsterdam | — | Dec 9 |
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Quantitative Sports Researcher - Graduate Hire](https://careers.sig.com/jobs/4454) | Bala Cynwyd | — | Nov 30 |
 | **[Jump Trading](https://quant-scraper.com/companies/jump)** | [Campus Quantitative Researcher / Trading Team PhD/Postdoc (Full-Time)](https://www.jumptrading.com/hr/job?gh_jid=8209424) | New York | USD 200k–250k | Oct 30 |
 | **[Marshall Wace](https://quant-scraper.com/companies/marshallwace)** | [Quant Research - Quant Associate Programme - 2027](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002) | London, New York | USD 150k–165k | Oct 13 |
@@ -566,8 +568,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Quantitative Researcher - Master's: 2027](https://careers.sig.com/jobs/11016) | Bala Cynwyd | — | Jun 29 |
 | **[Aquatic Capital Management](https://quant-scraper.com/companies/aquatic)** | [Quantitative Researcher, Early Career](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002) | Chicago, New York | USD 150k–200k | Apr 30 |
 | **Susquehanna International Group** | [Quantitative Researcher - Honours and Master's: 2026](https://careers.sig.com/jobs/10431) | Sydney | — | Jan 5 |
-| **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Graduate Quant](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4241558101) | Miami | — | — |
-| ↳ | [Graduate Quant](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4046970101) | Amsterdam | — | — |
 | **[DRW](https://quant-scraper.com/companies/drw)** | [Quantitative Researcher](https://www.drw.com/work-at-drw/listings/quantitative-researcher-3481214) | Chicago, New York | USD 250k–300k | — |
 | **[Graviton Research Capital](https://quant-scraper.com/companies/graviton)** | [Quantitative Researcher - 2027 Graduates](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) | Amsterdam, London +2 | — | — |
 | **[Hudson River Trading](https://quant-scraper.com/companies/hrt)** | [Algorithm Developer (Quant Research & Trading) - 2027 Grads](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050) | Singapore | — | — |
@@ -771,9 +771,9 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
+| **[Marshall Wace](https://quant-scraper.com/companies/marshallwace)** | [Tax Graduate](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8982564002) | London | General | — | Dec 18 |
 | **[Bridgewater Associates](https://quant-scraper.com/companies/bridgewater)** | [Corporate Concierge](https://job-boards.greenhouse.io/bridgewater89/jobs/8919645002) | New York, Westport | General | USD 80k–95k | Dec 17 |
 | ↳ | [Portfolio Associate](https://job-boards.greenhouse.io/bridgewater89/jobs/8811654002) | Westport | General | USD 200k | Dec 14 |
-| **[Marshall Wace](https://quant-scraper.com/companies/marshallwace)** | [Tax Graduate](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8982564002) | London | General | — | Dec 11 |
 | **[Squarepoint Capital](https://quant-scraper.com/companies/squarepoint)** | [Junior Risk Manager](https://www.squarepoint-capital.com/opportunity-details?id=7013910&gh_jid=7013910) | Paris, London | General | USD 125k+ | Dec 10 |
 | **Bridgewater Associates** | [Production Specialist](https://job-boards.greenhouse.io/bridgewater89/jobs/8976360002) | New York | General | USD 80k–130k | Dec 10 |
 | **[Two Sigma](https://quant-scraper.com/companies/twosigma)** | [Talent Acquisition Coordinator](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Talent-Acquisition-Coordinator/14437) | New York | General | USD 85k–100k | Dec 4 |
