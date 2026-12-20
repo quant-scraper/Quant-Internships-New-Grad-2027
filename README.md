@@ -4,7 +4,7 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**319** internships · **204** graduate roles · **79** programmes & insight weeks · updated 2026-12-20 01:57 UTC
+**319** internships · **202** graduate roles · **79** programmes & insight weeks · updated 2026-12-20 10:52 UTC
 
 ## Where the roles are
 
@@ -12,7 +12,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 |---|---:|---:|---:|---:|
 | Trading | [45](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [40](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [29](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [106](https://quant-scraper.com/quant?for=students&discipline=trading) |
 | Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [61](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [60](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [187](https://quant-scraper.com/quant?for=students&discipline=research) |
-| Software & technology | [84](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [84](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [57](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [197](https://quant-scraper.com/quant?for=students&discipline=technology) |
+| Software & technology | [84](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [83](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [56](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [195](https://quant-scraper.com/quant?for=students&discipline=technology) |
 | Operations, risk & other | [65](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [33](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [27](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [112](https://quant-scraper.com/quant?for=students&discipline=other) |
 
 <sub>A role open in several regions counts once in each.</sub>
@@ -24,10 +24,10 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
   - [Quantitative research](#quantitative-research--internships) (115)
   - [Software & technology](#software--technology--internships) (100)
   - [Operations, risk & other](#operations-risk--other--internships) (55)
-- [Graduate roles](#graduate-roles) (204)
+- [Graduate roles](#graduate-roles) (202)
   - [Trading](#trading--graduate-roles) (42)
   - [Quantitative research](#quantitative-research--graduate-roles) (67)
-  - [Software & technology](#software--technology--graduate-roles) (81)
+  - [Software & technology](#software--technology--graduate-roles) (79)
   - [Operations, risk & other](#operations-risk--other--graduate-roles) (14)
 - [Programmes & insight weeks](#programmes--insight-weeks) (79)
   - [Trading](#trading--programmes--insight-weeks) (15)
@@ -664,15 +664,13 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 </details>
 
 <details>
-<summary><b>Systems</b> (18)</summary>
+<summary><b>Systems</b> (16)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Associate Linux/Windows Engineer - New Grad](https://careers.sig.com/jobs/15677) | Bala Cynwyd | — | Dec 10 |
 | **[DRW](https://quant-scraper.com/companies/drw)** | [Software Engineer (Commodities Data Engineering)](https://www.drw.com/work-at-drw/listings/software-engineer-commodities-data-engineering-3664741) | Singapore | — | Dec 8 |
 | **Susquehanna International Group** | [Graduate Trading System Engineer: 2028](https://careers.sig.com/jobs/15479) | Sydney | — | Dec 6 |
-| **[Marshall Wace](https://quant-scraper.com/companies/marshallwace)** | [Software/Infrastructure Graduate - 2027 - London](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8645263002) | London | — | Sep 10 |
-| ↳ | [Software/Infrastructure Graduate - 2027 - Singapore](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8646976002) | Singapore | — | Sep 10 |
 | **[Old Mission Capital](https://quant-scraper.com/companies/oldmission)** | [Trading Production Engineer - 2027 Graduate Program](https://jobs.ashbyhq.com/old-mission-capital/c15a04cc-696a-4463-aae4-6b73bcf07162) | Chicago | USD 150k–200k | Sep 8 |
 | **Susquehanna International Group** | [Site Reliability Engineer Graduate: 2027](https://careers.sig.com/jobs/11429) | Dublin | — | Sep 7 |
 | ↳ | [Trading System Engineer - New Grad](https://careers.sig.com/jobs/11349) | Bala Cynwyd | — | Aug 21 |
