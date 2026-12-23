@@ -4,15 +4,15 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**313** internships · **204** graduate roles · **79** programmes & insight weeks · updated 2026-12-23 03:20 UTC
+**313** internships · **204** graduate roles · **79** programmes & insight weeks · updated 2026-12-23 12:21 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
 | Trading | [44](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [39](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [28](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [103](https://quant-scraper.com/quant?for=students&discipline=trading) |
-| Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [59](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [57](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [184](https://quant-scraper.com/quant?for=students&discipline=research) |
-| Software & technology | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [83](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [55](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [195](https://quant-scraper.com/quant?for=students&discipline=technology) |
+| Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [55](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [57](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [184](https://quant-scraper.com/quant?for=students&discipline=research) |
+| Software & technology | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [78](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [55](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [195](https://quant-scraper.com/quant?for=students&discipline=technology) |
 | Operations, risk & other | [67](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [33](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [28](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [114](https://quant-scraper.com/quant?for=students&discipline=other) |
 
 <sub>A role open in several regions counts once in each.</sub>
@@ -149,9 +149,9 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **Susquehanna International Group** | [Quantitative Research Internship - PhD](https://careers.sig.com/jobs/10429) | Sydney | — | Jan 5 |
 | **[DRW](https://quant-scraper.com/companies/drw)** | [Quantitative Research Intern](https://www.drw.com/work-at-drw/listings/quantitative-research-intern-3413670) | Chicago, New York | USD 250k–300k | — |
 | ↳ | [Quantitative Research Intern](https://www.drw.com/work-at-drw/listings/quantitative-research-intern-3455016) | London | — | — |
-| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Data Science Internship](https://www.gresearch.com/vacancies/data-science-internship/) | London | — | — |
-| ↳ | [Natural Language Processing Internship](https://www.gresearch.com/vacancies/natural-language-processing-internship/) | London | — | — |
-| ↳ | [Quant Research Internship](https://www.gresearch.com/vacancies/quant-research-internship/) | London | — | — |
+| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Data Science Internship](https://www.gresearch.com/vacancies/data-science-internship/) | — | — | — |
+| ↳ | [Natural Language Processing Internship](https://www.gresearch.com/vacancies/natural-language-processing-internship/) | — | — | — |
+| ↳ | [Quant Research Internship](https://www.gresearch.com/vacancies/quant-research-internship/) | — | — | — |
 | **[Graviton Research Capital](https://quant-scraper.com/companies/graviton)** | [Quantitative Researcher PhD - 2027 Internship](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002) | Amsterdam, London +1 | — | — |
 | **Hudson River Trading** | [Algorithm Development (Quant Research & Trading) Internship - Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | London, Singapore | — | — |
 | ↳ | [Algorithm Development (Quant Research & Trading) PhD Internship - Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837) | London, New York +1 | USD 302k | — |
@@ -188,7 +188,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **Citadel Securities** | [Machine Learning Researcher - PhD Intern (Asia)](https://www.citadelsecurities.com/careers/details/machine-learning-researcher-phd-intern-asia/) | Hong Kong, Singapore | — | Jul 1 |
 | **Citadel** | [Machine Learning Researcher - PhD Intern (Asia)](https://www.citadel.com/careers/details/machine-learning-researcher-phd-intern-asia/) | Hong Kong, Singapore | — | Jul 1 |
 | **Susquehanna International Group** | [Machine Learning Research Internship - PhD: 2027](https://careers.sig.com/jobs/10785) | Bala Cynwyd | — | Apr 9 |
-| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Machine Learning Research Internship](https://www.gresearch.com/vacancies/machine-learning-research-internship/) | London | — | — |
+| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Machine Learning Research Internship](https://www.gresearch.com/vacancies/machine-learning-research-internship/) | — | — | — |
 | **[IMC](https://quant-scraper.com/companies/imc)** | [Deep Learning Research Intern - 2027 - Sydney](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | Sydney | — | — |
 | ↳ | [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) | Amsterdam | — | — |
 | ↳ | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | New York | USD 300k | — |
@@ -249,7 +249,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
-| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Architecture and Innovation Software Engineering Internship](https://www.gresearch.com/vacancies/architecture-and-innovation-software-engineering-internship/) | London | — | Dec 17 |
+| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Architecture and Innovation Software Engineering Internship](https://www.gresearch.com/vacancies/architecture-and-innovation-software-engineering-internship/) | — | — | Dec 17 |
 | **[Schonfeld](https://quant-scraper.com/companies/schonfeld)** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) | Greenwich | USD 90k–120k | Dec 17 |
 | **[Squarepoint Capital](https://quant-scraper.com/companies/squarepoint)** | [Intern Software Developer - Singapore - 2027](https://www.squarepoint-capital.com/opportunity-details?id=6201998&gh_jid=6201998) | Singapore | — | Nov 30 |
 | ↳ | [Intern Software Developer - Montreal - 2027](https://www.squarepoint-capital.com/opportunity-details?id=7905463&gh_jid=7905463) | Montreal | — | Nov 30 |
@@ -273,7 +273,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Software Developer, Ph.D. Intern (New York) - Summer 2027](https://www.deshaw.com/careers/Software-Developer-Ph-D-Intern-New-York-Summer-2027-5893) | New York | USD 360k | — |
 | **[DRW](https://quant-scraper.com/companies/drw)** | [Software Developer Intern](https://www.drw.com/work-at-drw/listings/software-developer-intern-3477130) | Amsterdam | — | — |
 | ↳ | [Software Developer Intern](https://www.drw.com/work-at-drw/listings/software-developer-intern-3450191) | London | — | — |
-| **G-Research** | [Software Engineering Internship](https://www.gresearch.com/vacancies/software-engineering-intern/) | London | — | — |
+| **G-Research** | [Software Engineering Internship](https://www.gresearch.com/vacancies/software-engineering-intern/) | — | — | — |
 | **[Geneva Trading](https://quant-scraper.com/companies/geneva)** | [Python Developer Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242196007) | Chicago | USD 73k–83k | — |
 | **[Hudson River Trading](https://quant-scraper.com/companies/hrt)** | [Software Engineering Internship (C++ or Python) - Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | Austin, Chicago +3 | USD 302k | — |
 | **[Jane Street](https://quant-scraper.com/companies/janestreet)** | [Software Engineer](https://www.janestreet.com/join-jane-street/position/8617298002/) | Hong Kong | — | — |
@@ -301,7 +301,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [2027 - Internship, Infrastructure Engineer](https://www.qube-rt.com/careers/job?gh_jid=8773447002) | London, Paris | — | Dec 17 |
 | ↳ | [2027 - Internship, Infrastructure Engineering](https://www.qube-rt.com/careers/job?gh_jid=8749918002) | Hong Kong, Shanghai +1 | — | Dec 17 |
 | ↳ | [2027 - Placement Year Internship, Networks Site Reliability Engineer](https://www.qube-rt.com/careers/job?gh_jid=8964939002) | London | — | Dec 17 |
-| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Infrastructure Software Engineering Internship](https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/) | London | — | Nov 24 |
+| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Infrastructure Software Engineering Internship](https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/) | — | — | Nov 24 |
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Trading System Engineering Internship (C++): November 2027](https://careers.sig.com/jobs/11504) | Sydney | — | Nov 15 |
 | **[Jump Trading](https://quant-scraper.com/companies/jump)** | [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027952) | Singapore | — | Aug 18 |
 | ↳ | [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8007788) | Chicago | USD 200k–250k | Aug 18 |
@@ -343,7 +343,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 |---|---|---|---|---|
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Machine Learning Engineering Internship: Summer 2027](https://careers.sig.com/jobs/11620) | Hong Kong | — | Oct 8 |
 | **[IMC](https://quant-scraper.com/companies/imc)** | [Machine Learning Engineer Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) | New York | USD 200k | Oct 8 |
-| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Machine Learning Engineer Internship](https://www.gresearch.com/vacancies/machine-learning-engineer-intern/) | London | — | Oct 6 |
+| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Machine Learning Engineer Internship](https://www.gresearch.com/vacancies/machine-learning-engineer-intern/) | — | — | Oct 6 |
 | **Susquehanna International Group** | [Machine Learning Engineering Internship: Summer 2027](https://careers.sig.com/jobs/11555) | Bala Cynwyd | — | Sep 24 |
 | **[Millennium](https://quant-scraper.com/companies/millennium)** | [2027 Applied AI Engineer Intern, Dublin](https://campusjobs.mlp.com/careers/job/755957819151) | Dublin | — | Jul 28 |
 | ↳ | [2027 Applied AI Engineer Intern, London](https://campusjobs.mlp.com/careers/job/755957778829) | London | — | Jul 27 |
@@ -728,7 +728,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
-| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Graduate Machine Learning Engineer](https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/) | London | — | Oct 5 |
+| **[G-Research](https://quant-scraper.com/companies/gresearch)** | [Graduate Machine Learning Engineer](https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/) | — | — | Oct 5 |
 
 </details>
 
