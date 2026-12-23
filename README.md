@@ -4,26 +4,26 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**314** internships · **204** graduate roles · **79** programmes & insight weeks · updated 2026-12-22 22:00 UTC
+**313** internships · **204** graduate roles · **79** programmes & insight weeks · updated 2026-12-23 03:20 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
 | Trading | [44](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [39](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [28](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [103](https://quant-scraper.com/quant?for=students&discipline=trading) |
-| Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [59](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [59](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [186](https://quant-scraper.com/quant?for=students&discipline=research) |
+| Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [59](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [57](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [184](https://quant-scraper.com/quant?for=students&discipline=research) |
 | Software & technology | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [83](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [55](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [195](https://quant-scraper.com/quant?for=students&discipline=technology) |
-| Operations, risk & other | [67](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [33](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [27](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [113](https://quant-scraper.com/quant?for=students&discipline=other) |
+| Operations, risk & other | [67](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [33](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [28](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [114](https://quant-scraper.com/quant?for=students&discipline=other) |
 
 <sub>A role open in several regions counts once in each.</sub>
 
 ## Contents
 
-- [Internships](#internships) (314)
+- [Internships](#internships) (313)
   - [Trading](#trading--internships) (46)
-  - [Quantitative research](#quantitative-research--internships) (114)
+  - [Quantitative research](#quantitative-research--internships) (112)
   - [Software & technology](#software--technology--internships) (99)
-  - [Operations, risk & other](#operations-risk--other--internships) (55)
+  - [Operations, risk & other](#operations-risk--other--internships) (56)
 - [Graduate roles](#graduate-roles) (204)
   - [Trading](#trading--graduate-roles) (42)
   - [Quantitative research](#quantitative-research--graduate-roles) (67)
@@ -91,7 +91,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 ### Quantitative research — internships
 
 <details open>
-<summary><b>Quant</b> (78)</summary>
+<summary><b>Quant</b> (76)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -145,8 +145,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Quantitative Research Internship - PhD: Summer 2027](https://careers.sig.com/jobs/10818) | New York | USD 447k | Jun 29 |
 | ↳ | [Quantitative Research Internship - Master's: Summer 2027](https://careers.sig.com/jobs/10819) | Bala Cynwyd | — | Apr 21 |
 | ↳ | [Quantitative Research Internship - PhD: Summer 2027](https://careers.sig.com/jobs/10817) | Bala Cynwyd | — | Apr 21 |
-| **Citadel Securities** | [Quantitative Research - PhD Intern (Australia)](https://www.citadelsecurities.com/careers/details/quantitative-research-phd-intern-australia/) | Sydney | — | Feb 17 |
-| ↳ | [Quantitative Research Analyst Intern - BS/MS (Australia)](https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-intern-bs-ms-australia/) | Sydney | — | Feb 10 |
 | **Millennium** | [Off-Cycle Trading Intern - Quantitative Researcher, 2026, Shanghai](https://campusjobs.mlp.com/careers/job/755953958409) | Shanghai | — | Jan 23 |
 | **Susquehanna International Group** | [Quantitative Research Internship - PhD](https://careers.sig.com/jobs/10429) | Sydney | — | Jan 5 |
 | **[DRW](https://quant-scraper.com/companies/drw)** | [Quantitative Research Intern](https://www.drw.com/work-at-drw/listings/quantitative-research-intern-3413670) | Chicago, New York | USD 250k–300k | — |
@@ -452,6 +450,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **Citadel** | [Operations - Intern (Asia)](https://www.citadel.com/careers/details/operations-intern-asia/) | Singapore | General | — | Aug 13 |
 | ↳ | [Sector Data Analyst - Intern (Europe)](https://www.citadel.com/careers/details/sector-data-analyst-intern-europe/) | London | General | — | Jul 31 |
 | **Millennium** | [2027 Marketing and Communications Intern, London](https://campusjobs.mlp.com/careers/job/755957778881) | London | General | — | Jul 27 |
+| ↳ | [2027 Operations & Middle Office Intern, Singapore](https://campusjobs.mlp.com/careers/job/755957778888) | Singapore | General | — | Jul 27 |
 | **Citadel** | [Operations Analyst - Intern (Europe)](https://www.citadel.com/careers/details/operations-analyst-intern-europe/) | London | General | — | Jul 15 |
 | ↳ | [Sector Data Analyst - Intern (Asia)](https://www.citadel.com/careers/details/sector-data-analyst-intern-asia/) | Hong Kong, Singapore | General | — | Jul 15 |
 | **Susquehanna International Group** | [Tax Internship: Summer 2027](https://careers.sig.com/jobs/10965) | Bala Cynwyd | General | — | Jun 29 |
