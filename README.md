@@ -4,14 +4,14 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**312** internships · **202** graduate roles · **112** programmes & insight weeks · updated 2026-12-30 12:52 UTC
+**310** internships · **201** graduate roles · **111** programmes & insight weeks · updated 2026-12-30 23:45 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
-| Trading | [44](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [38](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [27](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [104](https://quant-scraper.com/quant?for=students&discipline=trading) |
-| Quantitative research | [94](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [56](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [59](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [187](https://quant-scraper.com/quant?for=students&discipline=research) |
+| Trading | [43](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [36](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [27](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [101](https://quant-scraper.com/quant?for=students&discipline=trading) |
+| Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [56](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [59](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [186](https://quant-scraper.com/quant?for=students&discipline=research) |
 | Software & technology | [86](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [76](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [55](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [194](https://quant-scraper.com/quant?for=students&discipline=technology) |
 | Operations, risk & other | [71](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [32](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [28](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [141](https://quant-scraper.com/quant?for=students&discipline=other) |
 
@@ -19,18 +19,18 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 ## Contents
 
-- [Internships](#internships) (312)
-  - [Trading](#trading--internships) (44)
-  - [Quantitative research](#quantitative-research--internships) (115)
+- [Internships](#internships) (310)
+  - [Trading](#trading--internships) (43)
+  - [Quantitative research](#quantitative-research--internships) (114)
   - [Software & technology](#software--technology--internships) (97)
   - [Operations, risk & other](#operations-risk--other--internships) (56)
-- [Graduate roles](#graduate-roles) (202)
-  - [Trading](#trading--graduate-roles) (42)
+- [Graduate roles](#graduate-roles) (201)
+  - [Trading](#trading--graduate-roles) (41)
   - [Quantitative research](#quantitative-research--graduate-roles) (67)
   - [Software & technology](#software--technology--graduate-roles) (79)
   - [Operations, risk & other](#operations-risk--other--graduate-roles) (14)
-- [Programmes & insight weeks](#programmes--insight-weeks) (112)
-  - [Trading](#trading--programmes--insight-weeks) (18)
+- [Programmes & insight weeks](#programmes--insight-weeks) (111)
+  - [Trading](#trading--programmes--insight-weeks) (17)
   - [Quantitative research](#quantitative-research--programmes--insight-weeks) (5)
   - [Software & technology](#software--technology--programmes--insight-weeks) (18)
   - [Operations, risk & other](#operations-risk--other--programmes--insight-weeks) (71)
@@ -56,11 +56,10 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **Citadel** | [Equities - Citadel Associate Program - Summer Internship 2028](https://www.citadel.com/careers/details/equities-citadel-associate-program-summer-internship-2028/) | New York | General | USD 130k–156k | Oct 5 |
 | **[Flow Traders](https://quant-scraper.com/companies/flowtraders)** | [Trading Intern](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | Hong Kong | General | — | Sep 30 |
 | **[Five Rings](https://quant-scraper.com/companies/fiverings)** | [Summer Intern 2027 - Quantitative Trader](https://job-boards.greenhouse.io/fiveringsllc/jobs/5139668008) | New York | Quant | USD 300k | Sep 1 |
-| **[Millennium](https://quant-scraper.com/companies/millennium)** | [2027 Quantitative Intern, Dublin (6 Month Internship)](https://campusjobs.mlp.com/careers/job/755958176965) | Dublin | Quant | — | Aug 19 |
 | **[Jump Trading](https://quant-scraper.com/companies/jump)** | [Campus Quantitative Trader (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027941) | Singapore | Quant | — | Aug 18 |
 | **Tower Research Capital** | [Quantitative Trader/Researcher Intern - Summer 2027](https://www.tower-research.com/open-positions/?gh_jid=8024128) | New York, Chicago | Quant | USD 182k–296k | Aug 12 |
 | **[PEAK6](https://quant-scraper.com/companies/peak6)** | [Trading Internship for Women+ Summer 2027](https://careers.peak6.com/jobs/business-operation-services/chicago-illinois-united-states-of-america/trading-internship-for-women-summer-2027/JR105061) | Chicago | General | USD 125k–156k | Aug 10 |
-| **Millennium** | [2027 Sector Specialist Intern, Tokyo](https://campusjobs.mlp.com/careers/job/755957778830) | Tokyo | General | — | Jul 27 |
+| **[Millennium](https://quant-scraper.com/companies/millennium)** | [2027 Sector Specialist Intern, Tokyo](https://campusjobs.mlp.com/careers/job/755957778830) | Tokyo | General | — | Jul 27 |
 | **Jump Trading** | [Campus Quantitative Trader (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8050772) | London, Amsterdam | Quant | — | Jul 24 |
 | **Citadel** | [International Equities - Intern (Asia)](https://www.citadel.com/careers/details/international-equities-intern-asia/) | Hong Kong, Singapore | General | — | Jul 15 |
 | **Citadel Securities** | [Quantitative Trading - Intern (Asia)](https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-asia/) | Hong Kong | Quant | — | Jul 15 |
@@ -176,7 +175,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 </details>
 
 <details>
-<summary><b>AI / ML</b> (20)</summary>
+<summary><b>AI / ML</b> (19)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -198,7 +197,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | ↳ | [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/position/8384490002/) | New York | USD 300k | — |
 | ↳ | [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/position/8594416002/) | London | — | — |
 | **Point72** | [Machine Learning Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002) | New York | — | — |
-| ↳ | [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | New York | — | — |
 | **[Two Sigma](https://quant-scraper.com/companies/twosigma)** | [AI Research Scientist - Intern (2027 Summer)](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-AI-Research-Scientist-Intern-2027-Summer/14096) | New York | USD 260k–286k | — |
 
 </details>
@@ -474,11 +472,10 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
 | **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Graduate Floor Trader 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763) | Chicago | General | — | Dec 30 |
-| **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Graduate Trading Investigations Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/5082864101) | Amsterdam | General | — | Dec 28 |
 | **[Wolverine Trading](https://quant-scraper.com/companies/wolverine)** | [Entry-Level Floor Trader](https://careers.wolve.com/en/postings/31a7d5ae-564a-47de-98ee-11858b627e4d) | Chicago | General | USD 50k–100k | Dec 16 |
 | **[Akuna Capital](https://quant-scraper.com/companies/akuna)** | [Junior Trader](https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141) | Chicago | General | USD 150k+ | Dec 15 |
 | **[Bridgewater Associates](https://quant-scraper.com/companies/bridgewater)** | [Trading Associate](https://job-boards.greenhouse.io/bridgewater89/jobs/8750718002) | Westport | General | USD 165k–190k | Dec 14 |
-| **Da Vinci** | [Graduate Trading Risk Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4719855101) | Amsterdam | General | — | Dec 9 |
+| **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Graduate Trading Risk Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4719855101) | Amsterdam | General | — | Dec 9 |
 | ↳ | [Graduate Trader](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4043984101) | Amsterdam | General | — | Dec 9 |
 | **[Old Mission Capital](https://quant-scraper.com/companies/oldmission)** | [ETF Sales Trader - 2027 Graduate Program (August Start)](https://jobs.ashbyhq.com/old-mission-capital/51b799ec-7b0f-4b71-8549-d48a340bd95d) | New York | General | USD 100k | Dec 7 |
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Graduate Trading Operations Analyst: 2028](https://careers.sig.com/jobs/15413) | Sydney | General | — | Dec 6 |
@@ -788,7 +785,6 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **[IMC](https://quant-scraper.com/companies/imc)** | [2027 Launchpad Quant Trading Program](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | Chicago | Quant | — | Dec 2 |
 | **[Optiver](https://quant-scraper.com/companies/optiver)** | [FutureFocus: Quants 2027](https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/) | Chicago | Quant | USD 88k | Nov 20 |
 | **[Akuna Capital](https://quant-scraper.com/companies/akuna)** | [Trading Sneak Peek Program: August 2027](https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610) | Chicago | General | — | Nov 19 |
-| ↳ | [Trading Sneak Peek Program: January 2027](https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500) | Chicago | General | — | Nov 19 |
 | ↳ | [Trading Sneak Peek Program: May 2027 (Reaching Women+)](https://www.akunacapital.com/careers/job/8011686/?gh_jid=8011686) | Chicago | General | — | Nov 19 |
 | **Five Rings** | [QT Connect 2027 - US](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008) | New York | Quant | — | Nov 16 |
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Hong Kong Quantitative Trading and Quantitative Strategy Development Discovery Program: April 2027](https://careers.sig.com/jobs/11193) | Hong Kong | Quant | — | Nov 16 |
