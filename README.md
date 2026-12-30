@@ -4,7 +4,7 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**312** internships · **202** graduate roles · **112** programmes & insight weeks · updated 2026-12-30 03:32 UTC
+**312** internships · **202** graduate roles · **112** programmes & insight weeks · updated 2026-12-30 12:52 UTC
 
 ## Where the roles are
 
@@ -41,9 +41,9 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
+| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [London Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970) | London | General | — | Dec 30 |
+| ↳ | [Amsterdam Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048591) | Amsterdam | General | — | Dec 30 |
 | **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Quant Trading Intern](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101) | Amsterdam | Quant | — | Dec 9 |
-| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [London Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970) | London | General | — | Dec 8 |
-| ↳ | [Amsterdam Trader Summer Internship 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048591) | Amsterdam | General | — | Dec 8 |
 | **[Virtu Financial](https://quant-scraper.com/companies/virtu)** | [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) | New York | General | USD 120k–156k | Dec 4 |
 | **[Susquehanna International Group](https://quant-scraper.com/companies/sig)** | [Trading Operations Analyst Internship: November 2027](https://careers.sig.com/jobs/13268) | Sydney | General | — | Nov 16 |
 | ↳ | [Quantitative Trader Internship: November 2027](https://careers.sig.com/jobs/11194) | Sydney | Quant | — | Nov 16 |
@@ -473,8 +473,8 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
+| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Graduate Floor Trader 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763) | Chicago | General | — | Dec 30 |
 | **[Da Vinci](https://quant-scraper.com/companies/davinci)** | [Graduate Trading Investigations Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/5082864101) | Amsterdam | General | — | Dec 28 |
-| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Graduate Floor Trader 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763) | Chicago | General | — | Dec 23 |
 | **[Wolverine Trading](https://quant-scraper.com/companies/wolverine)** | [Entry-Level Floor Trader](https://careers.wolve.com/en/postings/31a7d5ae-564a-47de-98ee-11858b627e4d) | Chicago | General | USD 50k–100k | Dec 16 |
 | **[Akuna Capital](https://quant-scraper.com/companies/akuna)** | [Junior Trader](https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141) | Chicago | General | USD 150k+ | Dec 15 |
 | **[Bridgewater Associates](https://quant-scraper.com/companies/bridgewater)** | [Trading Associate](https://job-boards.greenhouse.io/bridgewater89/jobs/8750718002) | Westport | General | USD 165k–190k | Dec 14 |
@@ -812,11 +812,11 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
+| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Women in Technology Spring Week 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8230037) | London | General | — | Dec 30 |
 | **[Jane Street](https://quant-scraper.com/companies/janestreet)** | [Machine Learning Talk at UChicago · Jan 11, 2027](https://www.janestreet.com/join-jane-street/programs-and-events/#event-20270111702906054) | Chicago | AI / ML | — | Dec 29 |
 | ↳ | [“Finance as Engineering” Talk at Columbia · Mar 3, 2027](https://www.janestreet.com/join-jane-street/programs-and-events/#event-20270303962728864) | New York | General | — | Dec 29 |
 | **[Hudson River Trading](https://quant-scraper.com/companies/hrt)** | [Explore HRT](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676) | London, New York +1 | Software | — | Dec 17 |
 | **[DRW](https://quant-scraper.com/companies/drw)** | [Discover DRW Technology](https://www.drw.com/work-at-drw/listings/discover-drw-technology-3671774) | Chicago | General | — | Dec 15 |
-| **[Maven Securities](https://quant-scraper.com/companies/maven)** | [Women in Technology Spring Week 2027](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8230037) | London | General | — | Dec 8 |
 | **[Citadel](https://quant-scraper.com/companies/citadel)** | [The Software Engineering Forum](https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum/) | New York | Software | — | Dec 3 |
 | **[Citadel Securities](https://quant-scraper.com/companies/citsec)** | [The Software Engineering Forum](https://www.citadelsecurities.com/careers/programs-and-events/the-software-engineering-forum/) | New York | Software | — | Dec 3 |
 | **[IMC](https://quant-scraper.com/companies/imc)** | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | Chicago | Software | — | Dec 2 |
