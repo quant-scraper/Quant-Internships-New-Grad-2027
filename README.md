@@ -4,14 +4,14 @@ Every open internship and graduate role at 57 quantitative trading firms, hedge 
 
 From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles) · [2027 AI/ML Internships & Graduate Roles](https://github.com/quant-scraper/AI-Student-Roles).
 
-**310** internships · **200** graduate roles · **112** programmes & insight weeks · updated 2027-01-01 13:41 UTC
+**309** internships · **200** graduate roles · **112** programmes & insight weeks · updated 2027-01-01 22:45 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
 | Trading | [43](https://quant-scraper.com/quant?for=students&discipline=trading&region=AMER) | [36](https://quant-scraper.com/quant?for=students&discipline=trading&region=EMEA) | [28](https://quant-scraper.com/quant?for=students&discipline=trading&region=APAC) | [102](https://quant-scraper.com/quant?for=students&discipline=trading) |
-| Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [56](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [58](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [185](https://quant-scraper.com/quant?for=students&discipline=research) |
+| Quantitative research | [93](https://quant-scraper.com/quant?for=students&discipline=research&region=AMER) | [55](https://quant-scraper.com/quant?for=students&discipline=research&region=EMEA) | [58](https://quant-scraper.com/quant?for=students&discipline=research&region=APAC) | [184](https://quant-scraper.com/quant?for=students&discipline=research) |
 | Software & technology | [85](https://quant-scraper.com/quant?for=students&discipline=technology&region=AMER) | [76](https://quant-scraper.com/quant?for=students&discipline=technology&region=EMEA) | [55](https://quant-scraper.com/quant?for=students&discipline=technology&region=APAC) | [193](https://quant-scraper.com/quant?for=students&discipline=technology) |
 | Operations, risk & other | [72](https://quant-scraper.com/quant?for=students&discipline=other&region=AMER) | [32](https://quant-scraper.com/quant?for=students&discipline=other&region=EMEA) | [28](https://quant-scraper.com/quant?for=students&discipline=other&region=APAC) | [142](https://quant-scraper.com/quant?for=students&discipline=other) |
 
@@ -19,9 +19,9 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 
 ## Contents
 
-- [Internships](#internships) (310)
+- [Internships](#internships) (309)
   - [Trading](#trading--internships) (44)
-  - [Quantitative research](#quantitative-research--internships) (113)
+  - [Quantitative research](#quantitative-research--internships) (112)
   - [Software & technology](#software--technology--internships) (97)
   - [Operations, risk & other](#operations-risk--other--internships) (56)
 - [Graduate roles](#graduate-roles) (200)
@@ -89,7 +89,7 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 ### Quantitative research — internships
 
 <details open>
-<summary><b>Quant</b> (78)</summary>
+<summary><b>Quant</b> (77)</summary>
 
 | Company | Role | Location | Salary | Posted |
 |---|---|---|---|---|
@@ -100,13 +100,12 @@ From **[QuantScraper](https://quant-scraper.com/quant?for=students)**, where you
 | **[Hudson River Trading](https://quant-scraper.com/companies/hrt)** | [Data Scientist Intern - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) | New York | USD 302k | Dec 21, 2026 |
 | **[Xantium](https://quant-scraper.com/companies/xantium)** | [Quantitative Researcher Intern](https://job-boards.greenhouse.io/xantium/jobs/4371217009) | London | USD 192k–228k | Dec 18, 2026 |
 | **[Schonfeld](https://quant-scraper.com/companies/schonfeld)** | [2027 Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Greenwich | USD 90k–120k | Dec 17, 2026 |
-| **[Man Group](https://quant-scraper.com/companies/mangroup)** | [2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) | London | — | Dec 17, 2026 |
 | **Qube Research & Technologies** | [2027 - Internship, Quantitative Research and Trading](https://www.qube-rt.com/careers/job?gh_jid=8785833002) | Aarhus, Budapest +4 | — | Dec 17, 2026 |
 | **[Millennium](https://quant-scraper.com/companies/millennium)** | [Off-Cycle Quant Research Trading Intern, Volatility Arbitrage, 2027, Hong Kong](https://campusjobs.mlp.com/careers/job/755960235042) | Hong Kong | — | Dec 9, 2026 |
 | **[PDT Partners](https://quant-scraper.com/companies/pdt)** | [Summer 2027 Quantitative Research Intern - PhD/Postdoctoral](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031) | New York | USD 225k | Dec 7, 2026 |
 | **[D. E. Shaw](https://quant-scraper.com/companies/deshaw)** | [Quantitative Researcher Intern (New York) - Summer 2027](https://www.deshaw.com/careers/Quantitative-Researcher-Intern-New-York-Summer-2027-5890) | New York | USD 300k | Nov 16, 2026 |
 | ↳ | [Quantitative Researcher, Ph.D. Intern (New York) - Summer 2027](https://www.deshaw.com/careers/Quantitative-Researcher-Ph-D-Intern-New-York-Summer-2027-5891) | New York | USD 360k | Nov 16, 2026 |
-| **Man Group** | [Quant Research Analyst Intern](https://job-boards.eu.greenhouse.io/mangroup/jobs/4982410101) | Shanghai | — | Oct 23, 2026 |
+| **[Man Group](https://quant-scraper.com/companies/mangroup)** | [Quant Research Analyst Intern](https://job-boards.eu.greenhouse.io/mangroup/jobs/4982410101) | Shanghai | — | Oct 23, 2026 |
 | **[Optiver](https://quant-scraper.com/companies/optiver)** | [Expressions of Interest - Quantitative Research Internship, Bachelor or Master (Summer 2028 - Shanghai)](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-bachelor-or-master-summer-2028-shanghai/) | Shanghai | — | Oct 20, 2026 |
 | ↳ | [Expressions of Interest - Quantitative Research Internship, PhD (Summer 2028 -Shanghai)](https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/expressions-of-interest-quantitative-research-internship-phd-summer-2028--shanghai/) | Shanghai | — | Oct 20, 2026 |
 | **[Citadel Securities](https://quant-scraper.com/companies/citsec)** | [Quantitative Researcher - Post-Doctoral Intern (US)](https://www.citadelsecurities.com/careers/details/quantitative-researcher-post-doctoral-intern-us/) | Miami, New York | USD 234k–302k | Sep 23, 2026 |
